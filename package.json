@@ -1,0 +1,12 @@
+{
+  "name": "ss-computers-ajmer",
+  "version": "1.0.0",
+  "description": "SS Computers Ajmer - IT Hardware, Refurbished & New Laptops Storefront with Admin Control Panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
