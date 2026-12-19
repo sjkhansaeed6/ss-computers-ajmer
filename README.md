@@ -27,3 +27,4 @@ Complete local IT hardware & refurbished laptop e-commerce catalog with an integ
 ## Customization Notes
 - Update your shop phone/WhatsApp number in `public/index.html` and `public/js/store.js` (`WHATSAPP_NUMBER`).
 - Update your exact Ajmer shop address in the footer of `public/index.html`.
+# ss-computers-ajmer
